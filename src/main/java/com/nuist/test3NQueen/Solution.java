@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * N 皇后问题求解器
+ * N 皇后问题求解问题
  */
 public class Solution {
 
